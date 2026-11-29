@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 14027)
+Total output lines: 804
+
 [
   {
     "id": "peganum-harmala",
@@ -29,7 +32,9 @@
     "photoLevel": "species",
     "referenceIds": [
       "karzhaubay-2026"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "alhagi-maurorum",
@@ -63,7 +68,9 @@
     "referenceIds": [
       "karzhaubay-2026",
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-cina",
@@ -98,7 +105,9 @@
     "referenceIds": [
       "karzhaubay-2026",
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "ferula-foetida",
@@ -133,7 +142,9 @@
     "referenceIds": [
       "karzhaubay-2026",
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-sublessingiana",
@@ -165,7 +176,9 @@
     "photoLevel": "genus",
     "referenceIds": [
       "karzhaubay-2026"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "matricaria-chamomilla",
@@ -198,7 +211,9 @@
     "photoLevel": "species",
     "referenceIds": [
       "karzhaubay-2026"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "cullen-drupaceum",
@@ -233,7 +248,9 @@
     "referenceIds": [
       "karzhaubay-2026",
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-terrae-albae",
@@ -268,7 +285,9 @@
     "referenceIds": [
       "karzhaubay-2026",
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "helichrysum-arenarium",
@@ -300,7 +319,9 @@
     "photoLevel": "species",
     "referenceIds": [
       "karzhaubay-2026"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "ferula-tenuisecta",
@@ -314,118 +335,15 @@
     "morphology": "Ферула туысына тән ірі күрделі шатыр гүлшоғыры бар; нақты түрлік белгіні гербарий үлгісімен тексеру керек.",
     "ecology": "Түркістан облысының тау етегі–шөлейт белдеуіндегі эфирмайлы өсімдіктер ресурсы жөніндегі мақалада аталады.",
     "distribution": "Өңірлік ресурс жұмысының түрлер тізімінде бар; дәл координат пен GBIF саны жарияланған деректе келтірілмеген.",
-    "flowering": "Нақты өңірлік мерзім дереккөзде жоқ.",
-    "medicine": "Эфирмайлы флора ресурсы ретінде аталған; түрге тән дәлелденген фармакологиялық әсер туралы дерек жеткіліксіз.",
-    "evidence": "Ibragimov және әріптестері, 2020: өңірдің шөлейт/тау етегі эфирмайлы флорасының тізімінде. Геонүктесі берілмеген.",
-    "tier": "Өңірлік ресурс тізімінде",
-    "photoFile": "",
-    "photoPage": "https://commons.wikimedia.org/wiki/Category:Ferula_(Apiaceae)",
-    "photoCredit": "Wikimedia Commons санаты",
-    "photoNote": "Түрге арналған, лицензиясы тексерілген фотосурет табылмады; бұрын қаралған файл фотосурет емес, лицензиясы нақтыланбаған иллюстрация еді.",
-    "sourceIds": [
-      "ibragimov-2020"
-    ],
-    "rank": "Түр",
-    "taxStatus": "POWO дерегімен салыстырылған; ескі әдеби атаулар синоним өрісінде сақталды.",
-    "nameStatus": "жұмыс атауы",
-    "photoLevel": "missing",
-    "referenceIds": [
-      "ibragimov-2020"
-    ]
-  },
-  {
-    "id": "ferula-varia",
-    "nameKk": "Құбылмалы ферула",
-    "latin": "Ferula varia (Schrenk) Trautv.",
-    "family": "Apiaceae",
-    "genus": "Ferula",
-    "epithet": "varia",
-    "form": "Көпжылдық шөптесін өсімдік",
-    "group": "Тау етегі мен шөлейт",
-    "morphology": "Ірі шатыр гүлшоғыры мен тілімденген жапырақтары бар ферула; түрлік морфологиясы өңірлік гербариймен нақтыланбаған.",
-    "ecology": "Өңірдің тау етегі мен шөлейт эфирмайлы өсімдіктер тізімінде көрсетілген.",
-    "distribution": "2020 жылғы өңірлік ресурс мақаласында бар; нақты жергілікті нүкте берілмеген.",
-    "flowering": "Нақты өңірлік мерзімі жарияланбаған.",
-    "medicine": "Эфир майлы ресурс ретінде қарастырылған. Түрге тән фармакологиялық/клиникалық дәлел каталогқа алынған әдебиетте жеткіліксіз.",
-    "evidence": "Ibragimov және әріптестері, 2020: өңірлік ресурстық түрлер тізімі; геобайланысқан жазба жоқ.",
-    "tier": "Өңірлік ресурс тізімінде",
-    "photoFile": "Ferula.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Ferula.jpg",
-    "photoCredit": "Khoshhat · CC BY-SA 4.0",
-    "photoNote": "Суретте Ferula communis көрсетілген. Бұл тек Ferula туысының мысалы; Ирактың Күрдістан өңірінде түсірілген, F. varia-ны не Түркістандағы таралуды растамайды.",
-    "sourceIds": [
-      "ibragimov-2020"
-    ],
-    "rank": "Түр",
-    "taxStatus": "POWO дерегімен салыстырылған; ескі әдеби атаулар синоним өрісінде сақталды.",
-    "nameStatus": "жұмыс атауы",
-    "photoLevel": "genus",
-    "referenceIds": [
-      "ibragimov-2020"
-    ]
-  },
-  {
-    "id": "alhagi-kirghisorum",
-    "nameKk": "Қырғыз жантағы",
-    "latin": "Alhagi pseudalhagi subsp. kirghisorum (Schrenk) Yakovl.",
-    "family": "Fabaceae",
-    "genus": "Alhagi",
-    "epithet": "pseudalhagi subsp. kirghisorum",
-    "form": "Тікенекті көпжылдық өсімдік",
-    "group": "Шөлейт және сортаң жер",
-    "morphology": "Жантақ туысына тән тікенекті өркендері мен бұршақ гүлдері бар; A. maurorum-нан түрлік айырмасын тексеретін үлгі қажет.",
-    "ecology": "Жантақтармен бірге Түркістан өңірінің шөлейт өсімдіктер қауымында аталады.",
-    "distribution": "Өңірлік ресурс мақаласында промыселдік қалыңдық түзетін түрлер қатарында көрсетілген; нақты координат жоқ.",
-    "flowering": "Нақты өңірлік фенологиясы жарияланбаған.",
-    "medicine": "Өңірлік зерттеу оны пайдалы өсімдік-шикізат ресурсы аясында атайды; түрге тән емдік әсер жөнінде дерек жеткіліксіз.",
-    "evidence": "Ibragimov және әріптестері, 2020: шөлейттің ресурс тізімі; геонүкте жарияланбаған.",
-    "tier": "Өңірлік ресурс тізімінде",
-    "photoFile": "Alhagi maurorum bush.JPG",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Alhagi_maurorum_bush.JPG",
-    "photoCredit": "Eitan f · CC BY-SA 3.0",
-    "photoNote": "Суретте A. maurorum көрсетілген. Бұл тек Alhagi туысының мысалы; Израильде түсірілген және A. pseudalhagi subsp. kirghisorum-ды растамайды.",
-    "sourceIds": [
-      "ibragimov-2020"
-    ],
-    "rank": "Тармақтүр",
-    "taxStatus": "POWO бұл атауды Alhagi pseudalhagi түрінің қабылданған тармақтүрі ретінде көрсетеді; 2020 жылғы өңірлік мақалада Alhagi kirghisorum атауы қолданылған.",
-    "nameStatus": "жұмыс атауы",
-    "photoLevel": "genus",
-    "synonym": "Alhagi kirghisorum Schrenk ex Fisch. & C.A.Mey.",
-    "referenceIds": [
-      "ibragimov-2020"
-    ]
-  },
-  {
-    "id": "matthiola-stoddartii",
-    "nameKk": "Стоддарт левкойы",
-    "latin": "Matthiola stoddartii (Stephan ex Willd.) Rech.f.",
-    "family": "Brassicaceae",
-    "genus": "Matthiola",
-    "epithet": "stoddartii",
-    "form": "Біржылдық шөптесін өсімдік",
-    "group": "Қуаң дала және шөлейт",
-    "morphology": "Айқасгүлділерге тән төрт күлтелі гүлдері бар; түрдің өңірлік морфологиясына арналған үлгілік сипаттама жеткіліксіз.",
-    "ecology": "Түркістан облысының жартылай шөлейт эфирмайлы флорасы тізімінде кездеседі.",
-    "distribution": "2020 жылғы зерттеуде пайдалы өсімдік ресурстарының бірі ретінде көрсетілген; дәл координат жарияланбаған.",
-    "flowering": "Өңірлік нақты мерзімі жарияланбаған.",
-    "medicine": "Эфирмайлы өсімдік тізімінде аталады; түрге тән дәрілік қасиетті растайтын дерек каталогта жоқ.",
-    "evidence": "Ibragimov және әріптестері, 2020: өңірлік ресурс тізімі; түрлік GBIF нүктесі белгісіз.",
-    "tier": "Өңірлік ресурс тізімінде",
-    "photoFile": "Matthiola longipetala.jpg",
-    "photoPage": "https://commons.wikimedia.org/wiki/File:Matthiola_longipetala.jpg",
-    "photoCredit": "Al-Bargit · CC BY-SA 3.0",
-    "photoNote": "Суреттегі таксон — Matthiola longipetala; M. stoddartii емес. Түркістандағы таралу дәлелі емес.",
-    "sourceIds": [
-      "ibragimov-2020"
-    ],
-    "rank": "Түр",
+    "flowering": "Нақты өңірлік …2027 tokens truncated…",
     "taxStatus": "2020 жылғы өңірлік мақалада Matthiola stoddartii атауы қолданылған; осы атауды POWO-дағы қабылданған таксонмен сенімді сәйкестендіру мүмкін болмады.",
     "nameStatus": "жұмыс атауы",
     "photoLevel": "related",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "papaver-pavoninum",
@@ -457,7 +375,9 @@
     "synonym": "Papaver pavoninum Schrenk (өңірлік зерттеудегі атау)",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-diffusa",
@@ -488,7 +408,9 @@
     "photoLevel": "genus",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-scoparia",
@@ -519,7 +441,9 @@
     "photoLevel": "species",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-turanica",
@@ -550,7 +474,9 @@
     "photoLevel": "genus",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "artemisia-tournefortiana",
@@ -581,7 +507,9 @@
     "photoLevel": "genus",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "lagocilus-pungens",
@@ -612,7 +540,9 @@
     "photoLevel": "missing",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
   },
   {
     "id": "salsola-arbuscula",
@@ -644,6 +574,121 @@
     "synonym": "Salsola arbuscula Pall. (өңірлік зерттеудегі атау)",
     "referenceIds": [
       "ibragimov-2020"
-    ]
+    ],
+    "districtIds": [],
+    "rarity": null
+  },
+  {
+    "id": "glycyrrhiza-uralensis",
+    "nameKk": "Орал миясы",
+    "latin": "Glycyrrhiza uralensis Fisch.",
+    "family": "Fabaceae",
+    "genus": "Glycyrrhiza",
+    "epithet": "uralensis",
+    "form": "Көпжылдық шөптесін өсімдік",
+    "group": "Өзен жайылмасы және ылғалды шалғын",
+    "morphology": "Сабағы 80 см-ге дейін жететін көпжылдық шөптесін өсімдік; жуан тамырсабағы мен тереңге тарайтын тамыр жүйесі бар.",
+    "ecology": "Арыс өзенінің жайылмасындағы өсімдік жабынында зерттелген; жайылма топырағы мен маусымдық ылғалға байланысты ортада өседі.",
+    "distribution": "Түлкібас ауданы, Арыс өзенінің жайылмасы: 2020 жылғы ботаникалық зерттеуде тіркелген. Жеке дараға тән GPS координаты жарияланбаған.",
+    "flowering": "Маусым–шілде (Түлкібас ауданындағы зерттеу).",
+    "medicine": "Тамырындағы глицирризин мен басқа қосылыстар фармакогнозиялық әдебиетте сипатталған. Бұл мәлімет емдік тиімділік, мөлшерлеме немесе өзін-өзі емдеу жөніндегі кеңесі емес.",
+    "evidence": "Түлкібас ауданындағы Арыс өзенінің жайылмасында жүргізілген ботаникалық зерттеу түрдің морфологиясын және гүлдеу мерзімін сипаттайды. Дара өсімдіктердің координаты көрсетілмеген.",
+    "gbif": null,
+    "tier": "Аудандық далалық зерттеу",
+    "photoFile": "Glycyrrhiza_uralensis_IMG_1086.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_uralensis_IMG_1086.jpg",
+    "photoCredit": "Wikimedia Commons · CC BY-SA 3.0",
+    "photoNote": "Glycyrrhiza uralensis түрінің ботаникалық фотосы. Сурет Түлкібас ауданындағы зерттеу орнының фотосы емес.",
+    "sourceIds": [
+      "mamurova-2020"
+    ],
+    "rank": "Түр",
+    "taxStatus": "POWO-дағы қабылданған түр атауымен салыстырылды.",
+    "nameStatus": "зерттеу мақаласында қолданылған атау",
+    "photoLevel": "species",
+    "referenceIds": [
+      "mamurova-2020",
+      "powo"
+    ],
+    "districtIds": [
+      "tulkibas"
+    ],
+    "rarity": null
+  },
+  {
+    "id": "cotoneaster-karatavicus",
+    "nameKk": "Қаратау ырғайы",
+    "latin": "Cotoneaster karatavicus Pojark.",
+    "family": "Rosaceae",
+    "genus": "Cotoneaster",
+    "epithet": "karatavicus",
+    "form": "Мәңгіжасыл бұта; зерттеуде шамамен 1,5 м",
+    "group": "Тасты беткейлер және тау шатқалдары",
+    "morphology": "Мәңгіжасыл бұта. 2025 жылғы далалық зерттеуде ересек өсімдіктердің бойы шамамен 1,5 м, жемістері ұсақ қызыл шоқтар түрінде сипатталған.",
+    "ecology": "Табиғи тау мекендерінде тіркелген; зерттеуде популяциялар маңындағы ағаш-бұта қауымдастығы бірге сипатталған.",
+    "distribution": "2024 жылғы экспедицияда Түркістан облысының Түлкібас ауданындағы Құлан су қоймасы маңынан 9 үлгі жиналған. Үлгі саны популяциядағы дара саны емес.",
+    "flowering": "Қолданылған геоботаникалық дереккөзде гүлдеу мерзімі көрсетілмеген.",
+    "medicine": "Дәрілік қасиеті осы дереккөздерде расталмаған. Бұл паспорт түрді дәрілік өсімдік деп көрсетпейді; ол сирек түр ретінде сақтау контексінде берілген.",
+    "evidence": "Қазақстанның Қызыл кітабына енгізілген сирек Rosaceae түрі. Түлкібас ауданындағы Құлан су қоймасы жинау орны ретінде мақалада көрсетілген.",
+    "gbif": null,
+    "tier": "Сирек түр · далалық жинау орны расталған",
+    "photoFile": "https://pub.mdpi-res.com/plants/plants-14-01526/article_deploy/html/images/plants-14-01526-g001-550.jpg",
+    "photoPage": "https://www.mdpi.com/2223-7737/14/10/1526",
+    "photoCredit": "Romadanova et al. · CC BY 4.0",
+    "photoNote": "Ғылыми мақаладағы көптүрлі фотокесте: Cotoneaster karatavicus A1–A3 панельдерінде берілген. Бұл жеке түрге ғана арналған кадр емес.",
+    "sourceIds": [
+      "rosaceae-2025",
+      "powo"
+    ],
+    "rank": "Түр",
+    "taxStatus": "POWO бойынша Cotoneaster karatavicus Pojark. атауы қабылданған.",
+    "nameStatus": "сипаттамалық қазақша жұмыс атауы",
+    "photoLevel": "plate",
+    "referenceIds": [
+      "rosaceae-2025",
+      "powo"
+    ],
+    "districtIds": [
+      "tulkibas"
+    ],
+    "rarity": "Қазақстанның Қызыл кітабына енгізілген сирек түр"
+  },
+  {
+    "id": "achillea-millefolium",
+    "nameKk": "Ақбас мыңжапырақ",
+    "latin": "Achillea millefolium L.",
+    "family": "Asteraceae",
+    "genus": "Achillea",
+    "epithet": "millefolium",
+    "form": "Көпжылдық шөптесін өсімдік",
+    "group": "Ашық тау бөктері және шалғынды алаңдар",
+    "morphology": "Тік сабақты көпжылдық шөп; жапырақтары терең тілімденген, ұсақ себет гүлдері жалпақ гүлшоғыр түзеді.",
+    "ecology": "Қазығұрт тауындағы ресурстық маршрутта аталған; ашық тау бөктері мен шалғынды алаңдарда өседі.",
+    "distribution": "Қазығұрт тауының 2018–2019 жылдардағы дәрілік өсімдіктер ресурсын зерттеу тізіміне енген. Мақалада жеке түрге арналған координат берілмеген.",
+    "flowering": "Мақалада фенологиялық мерзім көрсетілмеген.",
+    "medicine": "Қазығұрт зерттеуінде пайдалы өсімдік ретінде аталады. Бұл каталог әдеби-ресурстық деректі ғана береді және емдеу тәсілін не мөлшерін ұсынбайды.",
+    "evidence": "Түр 2019 жылғы Қазығұрт тауының дәрілік өсімдік ресурстары туралы маршруттық зерттеу тізімінде бар.",
+    "gbif": null,
+    "tier": "Қазығұрт маршруттық зерттеуінде аталған",
+    "photoFile": "Achillea millefolium.jpg",
+    "photoPage": "https://commons.wikimedia.org/wiki/File:Achillea_millefolium.jpg",
+    "photoCredit": "Wikimedia Commons · файл бетінде лицензиясы",
+    "photoNote": "Achillea millefolium түрінің фотосы. Сурет Қазығұрт ауданындағы зерттеу орнының фотосы емес.",
+    "sourceIds": [
+      "kazygurt-2019"
+    ],
+    "rank": "Түр",
+    "taxStatus": "POWO дерегімен салыстырылған қабылданған атау.",
+    "nameStatus": "2019 жылғы мақаладағы қазақша атау",
+    "photoLevel": "species",
+    "referenceIds": [
+      "kazygurt-2019",
+      "powo"
+    ],
+    "districtIds": [
+      "kazygurt"
+    ],
+    "rarity": null
   }
 ]
+
