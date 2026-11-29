@@ -1,0 +1,72 @@
+[
+  {
+    "id": "karzhaubay-2026",
+    "type": "Ғылыми шолу",
+    "title": "Beneficial Plants of the Turkistan Region: A Scoping Review of Their Chemical Diversity, Bioactivity, and Conservation for Sustainable Use",
+    "author": "Yerassyl Karzhaubay; Doktorkhan Aidarbayeva; Akbota Aitimbetova; Nurseit Kural; Zhaksylyk Pernebayev; Azhar Abubakirova",
+    "year": "2026",
+    "publisher": "Diversity, 18(8), 490",
+    "url": "https://doi.org/10.3390/d18080490",
+    "note": "Тоғыз түрдің жүйелеуі, биобелсенділігі және Түркістан өңіріндегі GBIF жазбалары. Геонүктелердің саны дарақ молдығын көрсетпейді; бірнеше түрге өңірлік координат жоқ."
+  },
+  {
+    "id": "ibragimov-2020",
+    "type": "Өңірлік зерттеу",
+    "title": "Natural resources of essential oil plants in the semi-desert of Turkestan region",
+    "author": "Ibragimov T.S. және әріптестері",
+    "year": "2020",
+    "publisher": "С. Сейфуллин атындағы Қазақ агротехникалық университетінің Ғылым жаршысы, №2(105), 128–130-бб.",
+    "url": "https://rmebrk.kz/journals/6037/78280.pdf",
+    "note": "Түркістан облысының жартылай шөлейт аймағындағы эфирмайлы өсімдіктерді және түрлер ресурсын қарастырады; тізімдегі кей таксондарға жеке координат берілмеген."
+  },
+  {
+    "id": "ibragimov-2019",
+    "type": "Өңірлік зерттеу",
+    "title": "Resources of medicine plants in the territory of the Small Seven Rivers Mountains Kazygurt",
+    "author": "Ibragimov T.C. және әріптестері",
+    "year": "2019",
+    "publisher": "С. Сейфуллин атындағы Қазақ агротехникалық университетінің Ғылым жаршысы, №3(102), 201–202-бб.",
+    "url": "https://rmebrk.kz/journals/5447/63104.pdf",
+    "note": "Қазығұртта пайдалы өсімдіктердің 32 түрінің ресурстары қарастырылған. Каталогтағы статистика популяция саны немесе қазіргі қор көлемі ретінде түсіндірілмейді."
+  },
+  {
+    "id": "powo",
+    "type": "Таксономиялық дерекқор",
+    "title": "Plants of the World Online (POWO)",
+    "author": "Royal Botanic Gardens, Kew",
+    "year": "2026",
+    "publisher": "Kew Science",
+    "url": "https://powo.science.kew.org/",
+    "note": "Қабылданған атаулар, синонимдер, тұқымдас пен ареалды тексеру көзі. Түр карточкаларындағы таксономиялық іздеу сілтемесі түр атауына апарады."
+  },
+  {
+    "id": "gbif",
+    "type": "Биоалуантүрлілік дерекқоры",
+    "title": "Global Biodiversity Information Facility (GBIF) — Occurrence API",
+    "author": "GBIF Secretariat",
+    "year": "2026",
+    "publisher": "GBIF.org",
+    "url": "https://techdocs.gbif.org/en/openapi/v1/occurrence",
+    "note": "Геобайланысқан гербарий және бақылау жазбалары. Бұл каталогта картаға координат ретінде тек жарияланған көзде анық көрсетілген аумақ салынған."
+  },
+  {
+    "id": "commons",
+    "type": "Фотосурет мұрағаты",
+    "title": "Wikimedia Commons — ашық медиа қоры",
+    "author": "Wikimedia Foundation және қатысушылар",
+    "year": "2026",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/",
+    "note": "Әр суреттің жеке файл бетінде авторы мен лицензиясы көрсетіледі. Кейбір суреттер түр деңгейінде емес, туыс деңгейінде таңбаланған; карточкада бұл ашық белгіленеді."
+  },
+  {
+    "id": "osm",
+    "type": "Картографиялық негіз",
+    "title": "OpenStreetMap",
+    "author": "OpenStreetMap қатысушылары",
+    "year": "2026",
+    "publisher": "OpenStreetMap Foundation",
+    "url": "https://www.openstreetmap.org/copyright",
+    "note": "Карта плиткалары мен деректері ашық. Көрсетілген өріс аумағы мақаланың фототіркеу аралығы; жеке өсімдік координаты емес."
+  }
+]
